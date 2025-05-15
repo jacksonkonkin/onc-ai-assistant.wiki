@@ -16,3 +16,7 @@
   * Break out into teams and create backlog tasks for individuals and set due dates for sprint 1
 * Work Block - _Remainder_
   * Either work in your groups or OYO
+
+TODO:
+* Think of some client questions to ask for Tuesday lab
+* Work on your assigned tasks
