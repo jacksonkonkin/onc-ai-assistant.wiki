@@ -5,3 +5,6 @@
 3. What authentication mechanism should we use for the Oceans 3.0 API tokens? Are there existing authentication flows we should integrate with?
 4. Are there any specific performance requirements for query response times?
 5. Do you have examples of typical user queries that we should be able to handle in our MVP?
+7. Admin portal
+8. Indigenous Communities
+9. Is it a web-app
