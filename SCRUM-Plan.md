@@ -12,3 +12,9 @@ Lastly, SCRUM master will go over the sprint plan with team and adjust dates/dea
 At the start of each sprint a Sprint Planning Meeting will be held where the teams discusses the goals for the upcoming sprint and understands the deliverables.
 
 At the end of each sprint a Sprint Review Meeting will be held where the team looks back and reflects on the past sprint and suggests improvements that can be made to the next one.
+
+The following questions are asked:
+
+1. What has been good during this sprint?
+1. What has not been that good?
+1. What kind of improvements could we do?
