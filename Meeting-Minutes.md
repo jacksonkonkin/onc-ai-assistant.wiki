@@ -1,22 +1,28 @@
 # Meeting Minutes
 ## Thursday, May 15 - _2hr_
 **Agenda:**
-* Introductions - _15min_
-  * Introduce each other
-* Meeting Plan - _5min_
-  * Go over the plan for weekly meetings
-  * Tuesday and Thursdays meet as group going through the SCRUM methodology (aprox. 1hr), then break out into groups and work, or work OYO
-* Requirements Workshop - _30min_
-  * Go through requirements as a group
-* Tech Selection - _10min_
-  * Select the frontend and backend technologies
-* Deliverables - _10min_
-  * Go over the deliverables for sprint 1 to inform the backlog plan
-* Backlog & Sprint Planning - _50min_
-  * Break out into teams and create backlog tasks for individuals and set due dates for sprint 1
-* Work Block - _Remainder_
-  * Either work in your groups or OYO
+1. Introductions - _15min_
+    * Team introduced eachother
+2. Meeting Plan - _5min_
+    * Went over the plan for weekly meetings
+    * Tuesday and Thursdays meet as group going through the SCRUM methodology (aprox. 1hr), then break out into groups and work, or work OYO
+3. Requirements Workshop - _30min_
+    * Team went through requirements as a group and discussed
+4. Tech Selection - _10min_
+    * Selected the frontend and backend technologies
+    * Will use react and next.js for frontend
+    * Will use ___ for backend
+    * Will use MongoDB Vector for vector embeddings, and a combination of Hugging Face LM's as well as LlaMa for RAG pipeline
+5. Deliverables - _10min_
+    * Went over and refined the deliverables for sprint 1 to inform the backlog plan
+    * SRS documentation and planning will be the main focus
+    * A very basic MVP will also be within scope
+6. Backlog & Sprint Planning - _50min_
+    * Broke out into teams and started the initial backlog tasks for individuals and began setting due dates for sprint 1
+    * Will need to spend some time on Tuesday on this as well
+7. Work Block - _Remainder_
+    * Work in your groups or OYO
 
-TODO:
+**TODO:**
 * Think of some client questions to ask for Tuesday lab
-* Work on your assigned tasks
+* Work on your assigned tasks and do research
