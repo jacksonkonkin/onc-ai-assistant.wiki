@@ -2,3 +2,7 @@ At the start of our Tuesday and Thursday meetings, everyone will answer the foll
 1. What did you do since last scrum meeting? 
 2. Do you have any obstacles? 
 3. What will you do before next meeting?
+
+At the start of each sprint a Sprint Planning Meeting will be held where the teams discusses the goals for the upcoming sprint and understands the deliverables.
+
+At the end of each sprint a Sprint Review Meeting will be held where the team looks back and reflects on the past sprint and suggests improvements that can be made to the next one.
