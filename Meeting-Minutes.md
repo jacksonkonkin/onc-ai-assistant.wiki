@@ -26,3 +26,12 @@
 **TODO:**
 * Think of some client questions to ask for Tuesday lab
 * Work on your assigned tasks and do research
+
+## Tuesday, May 20 - _3hr_
+**Agenda:**
+1. Bi-weekly stand up - _15min_
+    * Each member answers the three questions
+2. Go through backlog and add/remove/edit tasks - _30min_
+    * As we get more clarity on deliverables and make progress on development we will need to adjust the backlog and team tasks
+3. Work Block - _Remainder_
+    * Work in your groups or OYO
