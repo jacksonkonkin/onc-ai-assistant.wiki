@@ -6,5 +6,5 @@
 4. Are there any specific performance requirements for query response times?
 5. Do you have examples of typical user queries that we should be able to handle in our MVP?
 7. Admin portal
-8. Indigenous Communities
+8. How do we take "special care" of data relevant to indigenous communities? What data is relevant to indigenous communities? [Req 2.2.5] 
 9. Is it a web-app
