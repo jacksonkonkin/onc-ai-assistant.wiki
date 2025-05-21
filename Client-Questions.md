@@ -2,16 +2,16 @@
 
 ## 0.1 Simple and Intuitive Interface
 
-**1. Who are the specific target user groups, and what are their technical proficiency levels? (The documents mention researchers, students, educators, Indigenous communities, and policymakers.)**
+1. _**Who are the specific target user groups, and what are their technical proficiency levels? (The documents mention researchers, students, educators, Indigenous communities, and policymakers.)**_************
 2. Are there any specific accessibility standards beyond WCAG 2.1 AA that need to be considered?
-**3. What language complexity level should the interface target? (E.g., middle school reading level, high school, etc.)**
+3. _**What language complexity level should the interface target? (E.g., middle school reading level, high school, etc.)**_****************
 4. Are there any specific ONC design guidelines or brand requirements we should follow?
 5. Should the chatbot interface be available in languages other than English, particularly for Indigenous communities?
 
 ## 1.1-1.7 Natural Language Query and Response for Data Discovery
 
 1. What are the most common types of questions users currently ask about the data?
-**2. What is the expected response time for a typical query?**
+2. _**What is the expected response time for a typical query?**_**************
 3. How should the system handle queries about data that doesn't exist in the ONC archive?
 4. What specific metadata fields are most important to include in responses?
 5. How should the system prioritize different data sources when multiple sources are relevant?
@@ -21,7 +21,7 @@
 ## 2.1-2.4 Query Refinement, Assistance, and Feedback
 
 1. What specific criteria determine when a query is "too ambiguous" and requires clarification?
-**2. How many clarifying questions should the system ask before providing a best-effort response?**
+2. _**How many clarifying questions should the system ask before providing a best-effort response?**_**************
 3. What threshold determines "too many results" requiring search refinement suggestions?
 4. What specific feedback metrics are most valuable to capture from users?
 5. Should feedback be binary (helpful/not helpful) or more granular?
@@ -41,12 +41,12 @@
 
 ## 4.1-4.2 Data Download and Transparency
 
-**1. What are the size limitations for data that can be downloaded through the API?**
+1. _**What are the size limitations for data that can be downloaded through the API?**_******************
 2. What programming languages should be prioritized for generating download queries (Python, MATLAB, R)?
 3. What level of API query modification should be exposed to different user types?
 4. Are there specific security considerations for the data download process?
-**5. How should the system handle very large datasets in terms of user experience?**
-**1. Should users be warned about potential costs or processing time for large data requests?**
+5. _**How should the system handle very large datasets in terms of user experience?**_*****************
+1. _**Should users be warned about potential costs or processing time for large data requests?**_**********************
 
 ## 5.1-5.2 Admin & System Improvement
 
