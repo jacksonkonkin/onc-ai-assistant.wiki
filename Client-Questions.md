@@ -50,6 +50,7 @@
 3. What level of API query modification should be exposed to different user types?
 4. Are there specific security considerations for the data download process?
 5. _**How should the system handle very large datasets in terms of user experience?**_*****************
+Tell them to come back when and check later when the processing is being done. ONC has a shopping cart data method and they tell users to come back. If way to large, ask the user to be more specific
 1. _**Should users be warned about potential costs or processing time for large data requests?**_**********************
 
 ## 5.1-5.2 Admin & System Improvement
