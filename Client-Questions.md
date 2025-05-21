@@ -30,13 +30,13 @@
 
 ## 3.1-3.6 User Profile and Session Continuity
 
-1. What user profile information will be available from Oceans 3.0?
+1. What user profile information will be available from Oceans 3.0? 
 2. How long should the system maintain session history?
 3. What specific personalization features are highest priority?
 4. Are there any privacy regulations specific to the types of users (e.g., minors in educational settings) that need to be considered?
 5. What authentication methods are currently used in Oceans 3.0 that we should integrate with?
    > make one token for the whole instance? (after setup from Oceans 3.0, and use this to carry out)
-   always need
+  (this is what's decided now, only 1 dev token)
 6. Are there requirements for users to be able to delete their session history?
 7. How should the system handle API token expiration or authentication failures?
    > 
