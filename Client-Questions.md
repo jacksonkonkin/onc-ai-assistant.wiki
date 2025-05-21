@@ -39,7 +39,9 @@
    always need
 6. Are there requirements for users to be able to delete their session history?
 7. How should the system handle API token expiration or authentication failures?
+   > 
 8. What information from previous sessions should be prioritized for retrieval?
+   > could classify as low priority and not cache later, specific caching?
 
 ## 4.1-4.2 Data Download and Transparency
 
