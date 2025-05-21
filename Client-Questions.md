@@ -56,11 +56,12 @@ Tell them to come back when and check later when the processing is being done. O
 ## 5.1-5.2 Admin & System Improvement
 
 1. What specific query metrics and analytics are most valuable to track?
-1. How should user feedback be aggregated and presented in the admin portal?
-1. What role-based access controls are needed for the admin portal?
-1. Are there specific compliance requirements for logging and data retention?
-1. Should the system provide recommendations for knowledge base improvements based on common unanswered queries?
-1. What is the expected frequency of knowledge base updates?
+2. How should user feedback be aggregated and presented in the admin portal?
+> thumbs up/down, then keep trying to offer more help (generate more specific queries)
+3. What role-based access controls are needed for the admin portal?
+4. Are there specific compliance requirements for logging and data retention?
+5. Should the system provide recommendations for knowledge base improvements based on common unanswered queries?
+6. What is the expected frequency of knowledge base updates?
 
 ## Other
 1. How do we take "special care" of data relevant to indigenous communities? What data is relevant to indigenous communities? [Req 2.2.5] 
