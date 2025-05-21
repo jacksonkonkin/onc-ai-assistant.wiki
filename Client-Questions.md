@@ -60,3 +60,4 @@
 ## Other
 1. How do we take "special care" of data relevant to indigenous communities? What data is relevant to indigenous communities? [Req 2.2.5] 
 2. Is it a web-app?
+3. If a user asks question in french, does the AI respond in english ? or just not answer the questions?
